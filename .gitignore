@@ -1,3 +1,4 @@
 .github/
 release.bat
 src/lookout_fix_version-beta-tb.xpi
+.claude/
